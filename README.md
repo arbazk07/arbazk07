@@ -33,10 +33,6 @@
     <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arbazk07&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&layout=compact" alt="Top Langs" />
   </p>
 
-  <p>
-    <img src="https://nirzak-streak-stats.vercel.app/?user=arbazk07&theme=tokyonight&hide_border=true" alt="Streak" />
-  </p>
-
   <br/>
 
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
