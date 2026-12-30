@@ -74,9 +74,13 @@ Merged upstream contributions across computer vision, vector search, and agentic
 
 ### Engineering Notes & Papers
 
+- **[Handling Missing Frame Durations in Supervision's `_video_timing`](https://arbazk07.github.io/posts/supervision-video-timing-missing-duration/)** — root-cause trace behind merged fix `#3458` (`v0.34.4`)
+- **[Preventing False-Positive Agent Trace Detection in `datasets`](https://arbazk07.github.io/posts/datasets-agent-traces-false-positive/)** — lazy Arrow type-gated detection (`#9444`)
+- **[Making `ColumnDataSource.patch` Atomic in Bokeh](https://arbazk07.github.io/posts/bokeh-cds-patch-rollback/)** — slice-copy rollback without full-column cloning (`#16145`)
+- **[Preserving Loop & Conditional Redefinitions in Marimo](https://arbazk07.github.io/posts/marimo-notebook-converter-redefs/)** — carry-in bindings for reactive DAG conversion (`#12624`)
+- **[Debugging Local BM25 Multiprocessing in `qdrant-client`](https://arbazk07.github.io/posts/qdrant-local-bm25-multiprocessing/)** — root-cause trace behind merged fix `#1863`
 - **[Carbon-Aware LLM Routing Under Stale Grid Signals](https://arbazk07.github.io/posts/carbon-aware-llm-routing/)** — discrete-event findings &amp; [paper PDF](https://arbazk07.github.io/papers/carbon-aware-llm-routing.pdf)
 - **[Separating Target-Proxy Leakage from Pre-Split KNN Imputation](https://arbazk07.github.io/posts/aqi-target-leakage-audit/)** — 2&times;2 factorial evaluation &amp; [paper PDF](https://arbazk07.github.io/papers/aqi-capsnet-leakage-audit.pdf)
-- **[Debugging Local BM25 Multiprocessing in `qdrant-client`](https://arbazk07.github.io/posts/qdrant-local-bm25-multiprocessing/)** — root-cause trace behind upstream fix `#1863`
 
 ---
 
