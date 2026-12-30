@@ -1,46 +1,97 @@
-<div align="center">
- 
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+Arbaz+Khan;BS+AI+Student+%40+FAST+NUCES;Passionate+about+writing+efficient+code;Understanding+how+AI+works+under+the+hood" alt="Typing SVG" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+  <img alt="Arbaz Khan — AI Systems Engineer & Empirical ML Researcher" src="./assets/banner-dark.svg" width="100%">
+</picture>
 
-  <br/><br/>
+<br/>
 
-  <h3>💻 Tech Stack</h3>
+I build agentic tooling, audit ML pipelines for subtle leakage and reliability failures, and ship bug fixes into open-source Python &amp; AI libraries. Currently studying BS Artificial Intelligence at **FAST NUCES**, focused on how models, runtimes, and distributed systems behave under real failure conditions.
 
-  <img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />
-  <img src="https://img.shields.io/badge/Assembly%20(x86)-4d5357?style=for-the-badge&logo=intel&logoColor=white" />
+<p>
+  <a href="https://arbazk07.github.io"><img src="https://img.shields.io/badge/Research_%26_Notes-arbazk07.github.io-0f172a?style=flat-square&logo=readthedocs&logoColor=38bdf8" alt="Research & Notes" /></a>
+  <a href="https://www.linkedin.com/in/muhammad-arbaz-khan-ai/"><img src="https://img.shields.io/badge/LinkedIn-Muhammad_Arbaz_Khan-0f172a?style=flat-square&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" /></a>
+  <a href="mailto:marbazkhaan07@gmail.com"><img src="https://img.shields.io/badge/Email-marbazkhaan07%40gmail.com-0f172a?style=flat-square&logo=gmail&logoColor=34d399" alt="Email" /></a>
+  <a href="https://instagram.com/m.arbaz.khaan"><img src="https://img.shields.io/badge/Instagram-%40m.arbaz.khaan-0f172a?style=flat-square&logo=instagram&logoColor=f472b6" alt="Instagram" /></a>
+</p>
 
-  <br/>
-  
-  <img src="https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black" />
-  
-  <br/>
+---
 
-  <img src="https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white" />
+### Open Source
 
-  <br/><br/>
+Merged upstream contributions across computer vision, vector search, and agentic web infrastructure:
 
-  <h3>📊 GitHub Analytics</h3>
-  
-  <p>
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arbazk07&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&layout=compact" alt="Top Langs" />
-  </p>
+| Project | Contribution | PR |
+| :--- | :--- | :---: |
+| **[roboflow/supervision](https://github.com/roboflow/supervision)** | Fixed missing frame duration handling in `_video_timing` *(shipped in `v0.34.4`)* | [`#3458`](https://github.com/roboflow/supervision/pull/3458) |
+| **[qdrant/qdrant-client](https://github.com/qdrant/qdrant-client)** | Propagated `is_local_mode` to parallel inference workers for local execution | [`#1863`](https://github.com/qdrant/qdrant-client/pull/1863) |
+| **[cognizant-ai-labs/agentic-web](https://github.com/cognizant-ai-labs/agentic-web)** | Added ScopeShield &amp; PayRail Oracle under Open Agentic Web (MVP Profile 0.3) | [`#373`](https://github.com/cognizant-ai-labs/agentic-web/pull/373) |
 
-  <br/>
+---
 
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+### Selected Builds & Research
 
-  <br/><br/>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/arbazk07/patchswarm-ai"><strong>patchswarm-ai</strong></a> &nbsp;<code>Multi-Agent Security</code>
+      <br/><br/>
+      Autonomous multi-agent code security auditor and patch verification studio structured around Recon, RedTeam, Patch, and Verifier stages.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/arbazk07/faultbench-lab"><strong>faultbench-lab</strong></a> &nbsp;<code>Chaos &amp; Resilience</code>
+      <br/><br/>
+      Interactive API &amp; AI resilience oscilloscope, chaos fault-injection workbench, and TypeScript/Python middleware synthesizer.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/arbazk07/llm-carbon-router-sim"><strong>llm-carbon-router-sim</strong></a> &nbsp;<code>Systems Simulation</code>
+      <br/><br/>
+      Trace-driven discrete-event simulator evaluating carbon-aware LLM request routing under bursty Azure arrivals and stale grid telemetry.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/arbazk07/aqi-capsnet-leakage-audit"><strong>aqi-capsnet-leakage-audit</strong></a> &nbsp;<code>Empirical ML Audit</code>
+      <br/><br/>
+      Matched 2&times;2 factorial audit isolating target-proxy leakage from pre-split KNN imputation in CapsuleNet and XGBoost air-quality models.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/arbazk07/scopeshield-agentic-web"><strong>scopeshield-agentic-web</strong></a> &nbsp;<code>Agentic Web</code>
+      <br/><br/>
+      Two-origin privacy-first freelance contract risk and cross-border payout desk (<a href="https://payrail-oracle.vercel.app">live deployment</a>).
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/arbazk07/leasegate-stellar"><strong>leasegate-stellar</strong></a> &nbsp;<code>Agent Mandates</code>
+      <br/><br/>
+      Escrowed spending-cap mandates and SHA-256 receipt proofs for autonomous AI agents on Stellar Soroban.
+    </td>
+  </tr>
+</table>
 
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-arbaz-khan-ai/)
-  [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=flat&logo=Instagram&logoColor=white)](https://instagram.com/m.arbaz.khaan)
-  [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:marbazkhaan07@gmail.com)
-  
-  <br/>
-  
-  ![](https://visitcount.itsvg.in/api?id=arbazk07&icon=0&color=0)
+---
 
-</div>
+### Engineering Notes & Audits
+
+- **[Carbon-Aware LLM Routing Under Stale Grid Signals](https://arbazk07.github.io/posts/carbon-aware-llm-routing/)** — discrete-event findings &amp; [paper PDF](https://arbazk07.github.io/papers/carbon-aware-llm-routing.pdf)
+- **[Separating Target-Proxy Leakage from Pre-Split KNN Imputation](https://arbazk07.github.io/posts/aqi-target-leakage-audit/)** — 2&times;2 factorial ML audit &amp; [paper PDF](https://arbazk07.github.io/papers/aqi-capsnet-leakage-audit.pdf)
+- **[Debugging Local BM25 Multiprocessing in `qdrant-client`](https://arbazk07.github.io/posts/qdrant-local-bm25-multiprocessing/)** — root-cause trace behind upstream fix `#1863`
+
+---
+
+### Stack
+
+| Area | Tools |
+| :--- | :--- |
+| **Languages** | `Python` · `C++` · `C` · `TypeScript` · `JavaScript` · `x86 Assembly` |
+| **AI &amp; Data** | `PyTorch` · `XGBoost` · `NumPy` · `pandas` · `Qdrant` · `Hugging Face` · `OpenCV` |
+| **Systems &amp; Web** | `FastAPI` · `React` · `Playwright` · `POSIX IPC` · `Cloudflare Workers` · `Git / CI` |
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
+  <img alt="" src="./assets/footer-dark.svg" width="100%">
+</picture>
