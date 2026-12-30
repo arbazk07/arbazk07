@@ -1,26 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Arbaz Khan — AI Systems Engineer, Empirical ML Audits, Open-Source Contributor">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Arbaz Khan — AI Systems Engineer and Open-Source Contributor">
   <defs>
     <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#f8fafc" />
-      <stop offset="60%" stop-color="#f1f5f9" />
-      <stop offset="100%" stop-color="#ecfeff" />
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="58%" stop-color="#f8fafc" />
+      <stop offset="100%" stop-color="#f0f9ff" />
     </linearGradient>
-    <radialGradient id="glow-light" cx="78%" cy="35%" r="48%">
-      <stop offset="0%" stop-color="#0891b2" stop-opacity="0.12" />
-      <stop offset="65%" stop-color="#10b981" stop-opacity="0.04" />
-      <stop offset="100%" stop-color="#f8fafc" stop-opacity="0" />
+    <radialGradient id="glow-light" cx="80%" cy="32%" r="52%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.11" />
+      <stop offset="58%" stop-color="#4f46e5" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
     </radialGradient>
+    <linearGradient id="top-bar-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#4f46e5" />
+    </linearGradient>
     <linearGradient id="wave-stroke-light" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.5" />
-      <stop offset="50%" stop-color="#0891b2" stop-opacity="0.95" />
-      <stop offset="100%" stop-color="#059669" stop-opacity="0.95" />
+      <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.65" />
+      <stop offset="52%" stop-color="#0284c7" stop-opacity="0.98" />
+      <stop offset="100%" stop-color="#0d9488" stop-opacity="0.98" />
     </linearGradient>
     <linearGradient id="wave-fill-light" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#0891b2" stop-opacity="0.16" />
-      <stop offset="100%" stop-color="#0891b2" stop-opacity="0" />
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0" />
     </linearGradient>
     <pattern id="grid-light" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#cbd5e1" stroke-width="0.6" stroke-opacity="0.55" />
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#cbd5e1" stroke-width="0.6" stroke-opacity="0.5" />
     </pattern>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
@@ -43,34 +47,34 @@
   <rect x="1" y="1" width="898" height="218" rx="14" fill="url(#glow-light)" />
 
   <!-- Top accent bar -->
-  <rect x="42" y="1" width="96" height="2.5" rx="1.25" fill="#0891b2" />
+  <rect x="42" y="1" width="112" height="2.5" rx="1.25" fill="url(#top-bar-light)" />
 
   <!-- Status kicker -->
-  <circle cx="48" cy="46" r="4" fill="#059669" class="live-dot" />
-  <circle cx="48" cy="46" r="8" fill="#059669" fill-opacity="0.16" />
-  <text x="64" y="50" fill="#475569" font-size="11" letter-spacing="1.4" class="mono">OPEN SOURCE · AI SYSTEMS · RESEARCH</text>
+  <circle cx="48" cy="46" r="4" fill="#0d9488" class="live-dot" />
+  <circle cx="48" cy="46" r="8" fill="#0d9488" fill-opacity="0.16" />
+  <text x="64" y="50" fill="#475569" font-size="11" letter-spacing="1.4" class="mono">OPEN SOURCE · AI SYSTEMS · ENGINEERING</text>
 
   <!-- Main identity -->
   <text x="42" y="106" fill="#0f172a" font-size="42" font-weight="700" letter-spacing="-0.8" class="sans">Arbaz Khan</text>
-  <text x="42" y="136" fill="#475569" font-size="15.5" font-weight="400" class="sans">AI Systems Engineer &amp; Empirical ML Researcher · FAST NUCES</text>
+  <text x="42" y="136" fill="#475569" font-size="15.5" font-weight="400" class="sans">AI Systems Engineer &amp; Open-Source Contributor · FAST NUCES</text>
 
   <!-- Focus pills -->
   <g transform="translate(42, 162)">
-    <rect x="0" y="0" width="124" height="28" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" />
-    <text x="62" y="18" text-anchor="middle" fill="#1e293b" font-size="11.5" class="mono">Agentic Systems</text>
+    <rect x="0" y="0" width="128" height="28" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" />
+    <text x="64" y="18" text-anchor="middle" fill="#1e293b" font-size="11.5" class="mono">Agentic Systems</text>
 
-    <rect x="134" y="0" width="132" height="28" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" />
-    <text x="200" y="18" text-anchor="middle" fill="#1e293b" font-size="11.5" class="mono">ML Failure Audits</text>
+    <rect x="138" y="0" width="154" height="28" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" />
+    <text x="215" y="18" text-anchor="middle" fill="#1e293b" font-size="11.5" class="mono">Systems &amp; Reliability</text>
 
-    <rect x="276" y="0" width="136" height="28" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" />
-    <text x="344" y="18" text-anchor="middle" fill="#1e293b" font-size="11.5" class="mono">Python · C++ · TS</text>
+    <rect x="302" y="0" width="136" height="28" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" />
+    <text x="370" y="18" text-anchor="middle" fill="#1e293b" font-size="11.5" class="mono">Python · C++ · TS</text>
   </g>
 
   <!-- Right-side telemetry panel -->
   <g transform="translate(568, 34)">
-    <rect x="0" y="0" width="290" height="152" rx="11" fill="#ffffff" fill-opacity="0.92" stroke="#cbd5e1" stroke-width="1.1" />
+    <rect x="0" y="0" width="290" height="152" rx="11" fill="#ffffff" fill-opacity="0.94" stroke="#cbd5e1" stroke-width="1.1" />
     <text x="16" y="24" fill="#64748b" font-size="10" letter-spacing="1.2" class="mono">TELEMETRY // ARBAZK07</text>
-    <text x="274" y="24" text-anchor="end" fill="#059669" font-size="10" class="mono">NOMINAL</text>
+    <text x="274" y="24" text-anchor="end" fill="#0d9488" font-size="10" class="mono">NOMINAL</text>
     <line x1="16" y1="34" x2="274" y2="34" stroke="#e2e8f0" stroke-width="1" />
 
     <!-- Reference lines -->
@@ -80,8 +84,8 @@
     <!-- Waveform fill & stroke -->
     <path d="M 16 96 C 42 96, 52 72, 74 72 C 96 72, 102 92, 124 88 C 146 84, 156 48, 178 48 C 198 48, 206 78, 228 74 C 248 70, 256 54, 274 56 L 274 106 L 16 106 Z" fill="url(#wave-fill-light)" />
     <path d="M 16 96 C 42 96, 52 72, 74 72 C 96 72, 102 92, 124 88 C 146 84, 156 48, 178 48 C 198 48, 206 78, 228 74 C 248 70, 256 54, 274 56" fill="none" stroke="url(#wave-stroke-light)" stroke-width="2" stroke-linecap="round" class="trace" />
-    <circle cx="178" cy="48" r="3.5" fill="#0891b2" />
-    <circle cx="274" cy="56" r="3.5" fill="#059669" class="live-dot" />
+    <circle cx="178" cy="48" r="3.5" fill="#0284c7" />
+    <circle cx="274" cy="56" r="3.5" fill="#0d9488" class="live-dot" />
 
     <!-- Bottom telemetry footer -->
     <line x1="16" y1="112" x2="274" y2="112" stroke="#e2e8f0" stroke-width="1" />
