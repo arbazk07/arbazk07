@@ -10,6 +10,7 @@ I build agentic workflows, reliability tooling, and open-source fixes across Pyt
 
 <p>
   <a href="https://arbazk07.github.io"><img src="https://img.shields.io/badge/Research_%26_Notes-arbazk07.github.io-0e1422?style=flat-square&logo=readthedocs&logoColor=38bdf8" alt="Research & Notes" /></a>
+  <a href="https://dev.to/arbazk07"><img src="https://img.shields.io/badge/DEV.to-%40arbazk07-0e1422?style=flat-square&logo=devdotto&logoColor=e2e8f0" alt="DEV.to" /></a>
   <a href="https://www.linkedin.com/in/muhammad-arbaz-khan-ai/"><img src="https://img.shields.io/badge/LinkedIn-Muhammad_Arbaz_Khan-0e1422?style=flat-square&logo=linkedin&logoColor=818cf8" alt="LinkedIn" /></a>
   <a href="mailto:marbazkhaan07@gmail.com"><img src="https://img.shields.io/badge/Email-marbazkhaan07%40gmail.com-0e1422?style=flat-square&logo=gmail&logoColor=2dd4bf" alt="Email" /></a>
   <a href="https://instagram.com/m.arbaz.khaan"><img src="https://img.shields.io/badge/Instagram-%40m.arbaz.khaan-0e1422?style=flat-square&logo=instagram&logoColor=f472b6" alt="Instagram" /></a>
